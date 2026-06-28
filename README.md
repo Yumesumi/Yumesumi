@@ -6,7 +6,7 @@
 
 - 📫 How to reach me **YumesumiArikki@outlook.com**
 
-- 👨‍💻 Social mediae at **[https://space.bilibili.com/265604149](https://space.bilibili.com/265604149)**
+- 👨‍💻 Social media at **[https://space.bilibili.com/265604149](https://space.bilibili.com/265604149)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
