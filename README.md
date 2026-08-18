@@ -2,7 +2,7 @@
 
 ### PIE IN THE SKY
 
-- 🌱 I'm currently learning **Java**
+- 🌱 I'm NOOB,forgive me
 
 - 📫 How to reach me **YumesumiArikki@outlook.com**
 
